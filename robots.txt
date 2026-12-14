@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noenterprise.github.io/noe/sitemap.xml
